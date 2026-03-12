@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Virat Kohli",
+    "role": "Batsman",
+    "basePrice": 200,
+    "currentBid": 0,
+    "status": "available",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/316500/316584.2.png"
+  },
+  {
+    "id": 2,
+    "name": "MS Dhoni",
+    "role": "Wicketkeeper-Batsman",
+    "basePrice": 200,
+    "currentBid": 0,
+    "status": "available",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/319900/319932.4.png"
+  },
+  {
+    "id": 3,
+    "name": "Jasprit Bumrah",
+    "role": "Bowler",
+    "basePrice": 200,
+    "currentBid": 0,
+    "status": "available",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/319900/319934.4.png"
+  },
+  {
+    "id": 4,
+    "name": "Rohit Sharma",
+    "role": "Batsman",
+    "basePrice": 200,
+    "currentBid": 0,
+    "status": "available",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/316500/316581.png"
+  },
+  {
+    "id": 5,
+    "name": "Hardik Pandya",
+    "role": "All-rounder",
+    "basePrice": 200,
+    "currentBid": 0,
+    "status": "available",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/319900/319941.4.png"
+  },
+  {
+    "id": 6,
+    "name": "Rishabh Pant",
+    "role": "Wicketkeeper-Batsman",
+    "basePrice": 200,
+    "currentBid": 0,
+    "status": "available",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/319900/319942.4.png"
+  },
+  {
+    "id": 7,
+    "name": "Rashid Khan",
+    "role": "Bowler",
+    "basePrice": 150,
+    "currentBid": 0,
+    "status": "available",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/322600/322610.2.png"
+  },
+  {
+    "id": 8,
+    "name": "Heinrich Klaasen",
+    "role": "Wicketkeeper-Batsman",
+    "basePrice": 150,
+    "currentBid": 0,
+    "status": "available",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/316600/316616.2.png"
+  },
+  {
+    "id": 9,
+    "name": "Pat Cummins",
+    "role": "All-rounder",
+    "basePrice": 200,
+    "currentBid": 0,
+    "status": "available",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/316500/316583.png"
+  },
+  {
+    "id": 10,
+    "name": "Mitchell Starc",
+    "role": "Bowler",
+    "basePrice": 200,
+    "currentBid": 0,
+    "status": "available",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/316500/316597.png"
+  },
+  {
+    "id": 11,
+    "name": "Suryakumar Yadav",
+    "role": "Batsman",
+    "basePrice": 150,
+    "currentBid": 0,
+    "status": "available",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/319900/319946.4.png"
+  },
+  {
+    "id": 12,
+    "name": "Travis Head",
+    "role": "Batsman",
+    "basePrice": 150,
+    "currentBid": 0,
+    "status": "available",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/316500/316596.png"
+  },
+  {
+    "id": 13,
+    "name": "Shubman Gill",
+    "role": "Batsman",
+    "basePrice": 150,
+    "currentBid": 0,
+    "status": "available",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/319900/319943.4.png"
+  },
+  {
+    "id": 14,
+    "name": "Sanju Samson",
+    "role": "Wicketkeeper-Batsman",
+    "basePrice": 150,
+    "currentBid": 0,
+    "status": "available",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/319900/319944.4.png"
+  },
+  {
+    "id": 15,
+    "name": "Ravindra Jadeja",
+    "role": "All-rounder",
+    "basePrice": 150,
+    "currentBid": 0,
+    "status": "available",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/316500/316585.png"
+  },
+  {
+    "id": 16,
+    "name": "KL Rahul",
+    "role": "Wicketkeeper-Batsman",
+    "basePrice": 150,
+    "currentBid": 0,
+    "status": "available",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/316500/316582.png"
+  },
+  {
+    "id": 17,
+    "name": "Mohammed Shami",
+    "role": "Bowler",
+    "basePrice": 100,
+    "currentBid": 0,
+    "status": "available",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/316500/316588.png"
+  },
+  {
+    "id": 18,
+    "name": "Trent Boult",
+    "role": "Bowler",
+    "basePrice": 100,
+    "currentBid": 0,
+    "status": "available",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/316500/316595.png"
+  },
+  {
+    "id": 19,
+    "name": "Jos Buttler",
+    "role": "Wicketkeeper-Batsman",
+    "basePrice": 150,
+    "currentBid": 0,
+    "status": "available",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/316600/316609.png"
+  },
+  {
+    "id": 20,
+    "name": "Quinton de Kock",
+    "role": "Wicketkeeper-Batsman",
+    "basePrice": 100,
+    "currentBid": 0,
+    "status": "available",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/316600/316617.2.png"
+  }
+]
