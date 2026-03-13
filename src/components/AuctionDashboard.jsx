@@ -9,12 +9,14 @@ const AuctionDashboard = ({ players, teams, setPlayers, setTeams }) => {
   const [biddingTeamId, setBiddingTeamId] = useState(null);
   const [timeLeft, setTimeLeft] = useState(TIMER_DURATION);
   const [isPaused, setIsPaused] = useState(false);
+  const [selectedIncrement, setSelectedIncrement] = useState(10); // Default 10L
   
   const currentPlayer = players[currentPlayerIndex];
 
   const nextPlayer = useCallback(() => {
     setBiddingTeamId(null);
     setTimeLeft(TIMER_DURATION);
+    setSelectedIncrement(10); // Reset increment to default
     if (currentPlayerIndex < players.length - 1) {
       setCurrentPlayerIndex(prev => prev + 1);
     }
@@ -43,7 +45,7 @@ const AuctionDashboard = ({ players, teams, setPlayers, setTeams }) => {
     return () => clearInterval(interval);
   }, [timeLeft, isPaused, currentPlayer, biddingTeamId]);
 
-  const handleBid = (increment, teamId) => {
+  const handleBid = (teamId) => {
     if (currentPlayer.status !== 'available') return;
     
     // Reset timer on bid
@@ -52,7 +54,7 @@ const AuctionDashboard = ({ players, teams, setPlayers, setTeams }) => {
     
     const updatedPlayers = [...players];
     const currentPrice = updatedPlayers[currentPlayerIndex].currentBid || updatedPlayers[currentPlayerIndex].basePrice;
-    updatedPlayers[currentPlayerIndex].currentBid = currentPrice + increment;
+    updatedPlayers[currentPlayerIndex].currentBid = currentPrice + selectedIncrement;
     setPlayers(updatedPlayers);
   };
 
@@ -85,9 +87,17 @@ const AuctionDashboard = ({ players, teams, setPlayers, setTeams }) => {
   };
 
   const isTeamDisabled = (team) => {
-    const nextBidAmount = (currentPlayer.currentBid || currentPlayer.basePrice) + 10;
+    const nextBidAmount = (currentPlayer.currentBid || currentPlayer.basePrice) + selectedIncrement;
     return currentPlayer.status !== 'available' || nextBidAmount > team.budget || team.players.length >= 25;
   };
+
+  const increments = [
+    { label: '5L', value: 5 },
+    { label: '10L', value: 10 },
+    { label: '20L', value: 20 },
+    { label: '50L', value: 50 },
+    { label: '1 CR', value: 100 }
+  ];
 
   return (
     <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) 320px', gap: '2rem' }}>
@@ -130,8 +140,21 @@ const AuctionDashboard = ({ players, teams, setPlayers, setTeams }) => {
         </div>
         
         <div className="glass-card" style={{ padding: '1.5rem' }}>
+          <div style={{ display: 'flex', justifyContent: 'center', gap: '1rem', marginBottom: '1.5rem', borderBottom: '1px solid var(--glass-border)', paddingBottom: '1rem' }}>
+            {increments.map(inc => (
+              <button 
+                key={inc.value} 
+                onClick={() => setSelectedIncrement(inc.value)}
+                className={selectedIncrement === inc.value ? 'btn-gold' : 'btn-primary'}
+                style={{ padding: '0.4rem 1rem', fontSize: '0.8rem', opacity: selectedIncrement === inc.value ? 1 : 0.6 }}
+              >
+                +{inc.label}
+              </button>
+            ))}
+          </div>
+          
           <p style={{ color: 'var(--text-muted)', fontSize: '0.8rem', textAlign: 'center', marginBottom: '1rem', textTransform: 'uppercase' }}>Teams Bidding</p>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(5, 1fr)', gap: '1rem' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(5, 2fr)', gap: '1rem' }}>
             {teams.map(team => (
               <button 
                 key={team.id} 
@@ -147,7 +170,7 @@ const AuctionDashboard = ({ players, teams, setPlayers, setTeams }) => {
                   gap: '5px'
                 }}
                 disabled={isTeamDisabled(team)}
-                onClick={() => handleBid(10, team.id)}
+                onClick={() => handleBid(team.id)}
               >
                 <img src={team.logo} alt={team.id} style={{ width: '25px', height: '25px', objectFit: 'contain' }} />
                 <span>{team.id}</span>
